@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мур Норка — Мех да мёд</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Serif+Pro:ital@0;1&family=Unbounded:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка с декоративным фоном -->
+  <div class="top">
+
+    <header class="header container">
+      <a class="logo" href="/" aria-label="Мур Норка, на главную">
+        <img src="img/logo.svg" alt="Мур Норка" width="140" height="40">
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#catalog">Каталог</a></li>
+          <li><a class="nav__link" href="#blog">Блог</a></li>
+          <li><a class="nav__link" href="#shop">Магазин</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-button" type="button" aria-label="Поиск">
+          <img src="img/search.svg" alt="" width="20" height="20">
+        </button>
+        <button class="icon-button" type="button" aria-label="Избранное">
+          <img src="img/favorite.svg" alt="" width="20" height="20">
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Заголовок и лид -->
+  <div class="hero container">
+    <h1 class="hero__title">МЕХ ДА МЁД</h1>
+    <p class="hero__lead">Коллекция меховых шапок <br> &laquo;Мех да&nbsp;мёд&raquo;&nbsp;&mdash; оберег от&nbsp;зимней серости.  В&nbsp;ней мы&nbsp;соединили мягкость натурального  меха с&nbsp;эстетикой русской сказки.</p>
+  </div>
+
+  <main>
+
+    <!-- Доминирующий модуль: карточка товара -->
+    <article class="product container">
+      <img
+        class="product__image"
+        src="img/green.png"
+        alt="Женщина в тёмно-зелёной меховой шапке-ушанке на бежевом фоне"
+        width="500" height="613"
+        loading="eager">
+      <div class="product__info">
+        <h2 class="product__title">Хозяйка<br>медной<br>горы</h2>
+        <p class="product__text">Глубокий зелёный оттенок с благородным отливом. Для тех, кто любит тайны</p>
+        <p class="product__price">17 200 ₽</p>
+      </div>
+    </article>
+
+    <!-- Второй товар: зеркальная структура, фото справа -->
+    <article class="product product--reverse container">
+      <div class="product__info">
+        <h2 class="product__title">
+          Медуница
+          <img class="product__bee" src="img/bee.png" alt="" aria-hidden="true" width="24" height="24">
+        </h2>
+        <p class="product__text">Тёплый, медовый оттенок. Дарит ощущение солнечного дня даже в самую лютую метель. Настоящее золото, которое можно носить с собой</p>
+        <p class="product__price">14 800 ₽</p>
+      </div>
+      <img
+        class="product__image product__image--small"
+        src="img/yelow.png"
+        alt="Женщина в золотистой меховой шапке-ушанке на тёмно-бордовом фоне"
+        width="375" height="477"
+        loading="lazy">
+    </article>
+
+    <!-- Коллаж -->
+    <section class="collage container" aria-label="Наши покупатели в шапках коллекции">
+      <a class="collage__more" href="#catalog">Увидеть больше&gt;</a>
+      <div class="collage__scroller">
+        <img
+          class="collage__image"
+          src="img/people.png"
+          alt="Восемь покупателей в разных меховых шапках коллекции «Мех да мёд»"
+          loading="lazy">
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <nav class="footer__nav" aria-label="Дополнительные ссылки">
+        <ul class="footer__column">
+          <li><a href="#">Об изделиях</a></li>
+          <li><a href="#">Как ухаживать</a></li>
+          <li><a href="#">Сертификаты</a></li>
+        </ul>
+        <ul class="footer__column">
+          <li><a href="#">Партнёрам</a></li>
+          <li><a href="#">Об ателье</a></li>
+          <li><a href="#">Доставка</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contacts">
+        <address class="footer__address">
+          <span class="footer__email">
+            <a href="mailto:murnorka@mail.com">murnorka@mail.com</a>
+          </span>
+          <a href="tel:+74956468489">+7 495 646-84-89</a>
+          <span>ул. Титова, 45, Томск</span>
+        </address>
+        <ul class="footer__social">
+          <li><a href="#" aria-label="Мур Норка в TikTok"><img src="img/TikTok.svg" alt="" width="20" height="20"></a></li>
+          <li><a href="#" aria-label="Мур Норка в Telegram"><img src="img/telegram.svg" alt="" width="20" height="20"></a></li>
+          <li><a href="#" aria-label="Мур Норка ВКонтакте"><img src="img/vk.svg" alt="" width="20" height="20"></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
